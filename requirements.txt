@@ -2,3 +2,17 @@ streamlit
 requests
 reportlab
 pandas
+# Core app framework
+streamlit
+
+# HTTP requests to backend
+requests
+
+# PDF certificate generation
+reportlab
+
+# Data handling (optional but useful for JSON/CSV)
+pandas
+
+# Date/time utilities (optional, helps with certificates/logs)
+python-dateutil
