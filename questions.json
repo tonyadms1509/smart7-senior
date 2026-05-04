@@ -1,0 +1,618 @@
+[
+  {
+    "question": "What is 7 + 8?",
+    "options": ["12", "14", "15", "16"],
+    "answer": "15",
+    "explanation": "Add 7 and 8 together: 7 + 8 = 15."
+  },
+  {
+    "question": "Simplify: 3 × (2 + 4)",
+    "options": ["9", "12", "18", "24"],
+    "answer": "18",
+    "explanation": "Inside brackets: 2 + 4 = 6. Then multiply: 3 × 6 = 18."
+  },
+  {
+    "question": "What is the square root of 81?",
+    "options": ["7", "8", "9", "10"],
+    "answer": "9",
+    "explanation": "The square root of 81 is the number that multiplies by itself to give 81. 9 × 9 = 81."
+  },
+  {
+    "question": "Solve: 2x = 10",
+    "options": ["2", "5", "10", "20"],
+    "answer": "5",
+    "explanation": "Divide both sides by 2: 10 ÷ 2 = 5."
+  },
+  {
+    "question": "What is 25% of 200?",
+    "options": ["25", "50", "75", "100"],
+    "answer": "50",
+    "explanation": "25% means one quarter. 200 ÷ 4 = 50."
+  },
+  {
+    "question": "Convert 0.75 to a fraction.",
+    "options": ["1/2", "3/4", "2/3", "4/5"],
+    "answer": "3/4",
+    "explanation": "0.75 = 75/100 = 3/4 when simplified."
+  },
+  {
+    "question": "What is 9 × 6?",
+    "options": ["45", "54", "63", "72"],
+    "answer": "54",
+    "explanation": "Multiply: 9 × 6 = 54."
+  },
+  {
+    "question": "Simplify: 12 ÷ 3 + 2",
+    "options": ["4", "6", "8", "10"],
+    "answer": "6",
+    "explanation": "First divide: 12 ÷ 3 = 4. Then add 2: 4 + 2 = 6."
+  },
+  {
+    "question": "What is the perimeter of a square with side length 5?",
+    "options": ["10", "15", "20", "25"],
+    "answer": "20",
+    "explanation": "Perimeter = 4 × side length = 4 × 5 = 20."
+  },
+  {
+    "question": "What is the value of π (approx)?",
+    "options": ["2.14", "3.14", "4.14", "5.14"],
+    "answer": "3.14",
+    "explanation": "Pi (π) is approximately 3.14, used in circle calculations."
+  },
+  
+  {
+    "question": "Solve: 5x = 25",
+    "options": ["3", "4", "5", "6"],
+    "answer": "5",
+    "explanation": "Divide both sides by 5: 25 ÷ 5 = 5."
+  },
+  {
+    "question": "What is 2/3 of 90?",
+    "options": ["30", "45", "60", "75"],
+    "answer": "60",
+    "explanation": "Multiply 90 × 2/3 = 60."
+  },
+  {
+    "question": "Simplify: (10 + 5) × 2",
+    "options": ["20", "25", "30", "35"],
+    "answer": "30",
+    "explanation": "First add inside brackets: 10 + 5 = 15. Then multiply: 15 × 2 = 30."
+  },
+  {
+    "question": "What is the area of a rectangle with length 8 and width 6?",
+    "options": ["14", "28", "36", "48"],
+    "answer": "48",
+    "explanation": "Area = length × width = 8 × 6 = 48."
+  },
+  {
+    "question": "Convert 1.5 hours into minutes.",
+    "options": ["60", "90", "120", "150"],
+    "answer": "90",
+    "explanation": "1 hour = 60 minutes. 1.5 × 60 = 90 minutes."
+  },
+  {
+    "question": "What is the cube of 4?",
+    "options": ["12", "16", "64", "81"],
+    "answer": "64",
+    "explanation": "Cube means multiply the number three times: 4 × 4 × 4 = 64."
+  },
+  {
+    "question": "Simplify: 100 ÷ (5 × 2)",
+    "options": ["5", "10", "20", "25"],
+    "answer": "10",
+    "explanation": "Inside brackets: 5 × 2 = 10. Then 100 ÷ 10 = 10."
+  },
+  {
+    "question": "What is the mean of 4, 8, 12, 16?",
+    "options": ["8", "10", "12", "14"],
+    "answer": "10",
+    "explanation": "Mean = (sum of values ÷ number of values). (4+8+12+16) ÷ 4 = 40 ÷ 4 = 10."
+  },
+  {
+    "question": "Solve: 9x = 81",
+    "options": ["7", "8", "9", "10"],
+    "answer": "9",
+    "explanation": "Divide both sides by 9: 81 ÷ 9 = 9."
+  },
+  {
+    "question": "What is the perimeter of a triangle with sides 5, 7, and 9?",
+    "options": ["19", "20", "21", "22"],
+    "answer": "21",
+    "explanation": "Perimeter = sum of all sides = 5 + 7 + 9 = 21."
+  },
+  
+  {
+    "question": "Simplify: (20 ÷ 5) + 7",
+    "options": ["9", "10", "11", "12"],
+    "answer": "11",
+    "explanation": "First divide: 20 ÷ 5 = 4. Then add 7: 4 + 7 = 11."
+  },
+  {
+    "question": "What is 40% of 250?",
+    "options": ["50", "75", "100", "125"],
+    "answer": "100",
+    "explanation": "40% = 40/100. Multiply 250 × 0.4 = 100."
+  },
+  {
+    "question": "Solve: 3x + 5 = 20",
+    "options": ["3", "4", "5", "6"],
+    "answer": "5",
+    "explanation": "Subtract 5: 20 − 5 = 15. Then divide by 3: 15 ÷ 3 = 5."
+  },
+  {
+    "question": "What is the area of a triangle with base 10 and height 6?",
+    "options": ["20", "30", "40", "50"],
+    "answer": "30",
+    "explanation": "Area = ½ × base × height = ½ × 10 × 6 = 30."
+  },
+  {
+    "question": "Convert 2.5 km into meters.",
+    "options": ["1500", "2000", "2500", "3000"],
+    "answer": "2500",
+    "explanation": "1 km = 1000 m. 2.5 × 1000 = 2500 m."
+  },
+  {
+    "question": "What is the square of 12?",
+    "options": ["124", "144", "164", "184"],
+    "answer": "144",
+    "explanation": "Square means multiply the number by itself: 12 × 12 = 144."
+  },
+  {
+    "question": "Simplify: (15 − 7) × 3",
+    "options": ["21", "24", "27", "30"],
+    "answer": "24",
+    "explanation": "Inside brackets: 15 − 7 = 8. Then multiply: 8 × 3 = 24."
+  },
+  {
+    "question": "What is the median of 3, 7, 9, 11, 15?",
+    "options": ["7", "9", "11", "15"],
+    "answer": "9",
+    "explanation": "Median is the middle value when numbers are ordered. Here the middle is 9."
+  },
+  {
+    "question": "Solve: 4x = 36",
+    "options": ["7", "8", "9", "10"],
+    "answer": "9",
+    "explanation": "Divide both sides by 4: 36 ÷ 4 = 9."
+  },
+  {
+    "question": "What is the circumference of a circle with radius 7 (use π ≈ 3.14)?",
+    "options": ["21.98", "43.96", "49.98", "55.96"],
+    "answer": "43.96",
+    "explanation": "Circumference = 2 × π × r = 2 × 3.14 × 7 = 43.96."
+  },
+  
+  {
+    "question": "Simplify: (18 ÷ 3) + 12",
+    "options": ["14", "16", "18", "20"],
+    "answer": "18",
+    "explanation": "First divide: 18 ÷ 3 = 6. Then add 12: 6 + 12 = 18."
+  },
+  {
+    "question": "What is 75% of 80?",
+    "options": ["50", "55", "60", "65"],
+    "answer": "60",
+    "explanation": "75% = 75/100. Multiply 80 × 0.75 = 60."
+  },
+  {
+    "question": "Solve: 2x + 7 = 21",
+    "options": ["5", "6", "7", "8"],
+    "answer": "7",
+    "explanation": "Subtract 7: 21 − 7 = 14. Then divide by 2: 14 ÷ 2 = 7."
+  },
+  {
+    "question": "What is the area of a square with side length 9?",
+    "options": ["72", "81", "90", "99"],
+    "answer": "81",
+    "explanation": "Area = side × side = 9 × 9 = 81."
+  },
+  {
+    "question": "Convert 3.2 liters into milliliters.",
+    "options": ["320", "3200", "32000", "320000"],
+    "answer": "3200",
+    "explanation": "1 liter = 1000 ml. 3.2 × 1000 = 3200 ml."
+  },
+  {
+    "question": "What is the square root of 144?",
+    "options": ["10", "11", "12", "13"],
+    "answer": "12",
+    "explanation": "12 × 12 = 144, so √144 = 12."
+  },
+  {
+    "question": "Simplify: (25 − 10) ÷ 5",
+    "options": ["2", "3", "4", "5"],
+    "answer": "3",
+    "explanation": "Inside brackets: 25 − 10 = 15. Then divide: 15 ÷ 5 = 3."
+  },
+  {
+    "question": "What is the mode of 2, 4, 4, 6, 8?",
+    "options": ["2", "4", "6", "8"],
+    "answer": "4",
+    "explanation": "Mode is the most frequent value. Here, 4 appears twice."
+  },
+  {
+    "question": "Solve: 7x = 56",
+    "options": ["6", "7", "8", "9"],
+    "answer": "8",
+    "explanation": "Divide both sides by 7: 56 ÷ 7 = 8."
+  },
+  {
+    "question": "What is the volume of a cube with side length 5?",
+    "options": ["75", "100", "125", "150"],
+    "answer": "125",
+    "explanation": "Volume = side³ = 5 × 5 × 5 = 125."
+  },
+  
+  {
+    "question": "Simplify: (30 ÷ 6) × 4",
+    "options": ["15", "18", "20", "24"],
+    "answer": "20",
+    "explanation": "First divide: 30 ÷ 6 = 5. Then multiply: 5 × 4 = 20."
+  },
+  {
+    "question": "What is 10% of 450?",
+    "options": ["40", "45", "50", "55"],
+    "answer": "45",
+    "explanation": "10% means divide by 10. 450 ÷ 10 = 45."
+  },
+  {
+    "question": "Solve: 4x − 8 = 12",
+    "options": ["3", "4", "5", "6"],
+    "answer": "5",
+    "explanation": "Add 8: 12 + 8 = 20. Then divide by 4: 20 ÷ 4 = 5."
+  },
+  {
+    "question": "What is the area of a circle with radius 5 (use π ≈ 3.14)?",
+    "options": ["50", "75", "78.5", "80"],
+    "answer": "78.5",
+    "explanation": "Area = π × r² = 3.14 × 25 = 78.5."
+  },
+  {
+    "question": "Convert 2500 grams into kilograms.",
+    "options": ["2.5", "25", "250", "0.25"],
+    "answer": "2.5",
+    "explanation": "1000 g = 1 kg. 2500 ÷ 1000 = 2.5 kg."
+  },
+  {
+    "question": "What is the square of 15?",
+    "options": ["200", "215", "225", "240"],
+    "answer": "225",
+    "explanation": "Square means multiply the number by itself: 15 × 15 = 225."
+  },
+  {
+    "question": "Simplify: (50 − 20) ÷ 10",
+    "options": ["2", "3", "4", "5"],
+    "answer": "3",
+    "explanation": "Inside brackets: 50 − 20 = 30. Then divide: 30 ÷ 10 = 3."
+  },
+  {
+    "question": "What is the range of 5, 12, 18, 20?",
+    "options": ["12", "13", "14", "15"],
+    "answer": "15",
+    "explanation": "Range = largest − smallest = 20 − 5 = 15."
+  },
+  {
+    "question": "Solve: 8x = 64",
+    "options": ["6", "7", "8", "9"],
+    "answer": "8",
+    "explanation": "Divide both sides by 8: 64 ÷ 8 = 8."
+  },
+  {
+    "question": "What is the volume of a rectangular box with length 10, width 4, and height 3?",
+    "options": ["100", "110", "120", "130"],
+    "answer": "120",
+    "explanation": "Volume = length × width × height = 10 × 4 × 3 = 120."
+  },
+  
+  {
+    "question": "Simplify: (45 ÷ 9) + 11",
+    "options": ["14", "15", "16", "17"],
+    "answer": "16",
+    "explanation": "First divide: 45 ÷ 9 = 5. Then add 11: 5 + 11 = 16."
+  },
+  {
+    "question": "What is 20% of 300?",
+    "options": ["50", "60", "70", "80"],
+    "answer": "60",
+    "explanation": "20% = 20/100. Multiply 300 × 0.2 = 60."
+  },
+  {
+    "question": "Solve: 6x − 9 = 15",
+    "options": ["3", "4", "5", "6"],
+    "answer": "4",
+    "explanation": "Add 9: 15 + 9 = 24. Then divide by 6: 24 ÷ 6 = 4."
+  },
+  {
+    "question": "What is the area of a parallelogram with base 12 and height 7?",
+    "options": ["72", "74", "82", "84"],
+    "answer": "84",
+    "explanation": "Area = base × height = 12 × 7 = 84."
+  },
+  {
+    "question": "Convert 0.25 into a fraction.",
+    "options": ["1/2", "1/3", "1/4", "2/5"],
+    "answer": "1/4",
+    "explanation": "0.25 = 25/100 = 1/4 when simplified."
+  },
+  {
+    "question": "What is the cube of 6?",
+    "options": ["126", "216", "256", "296"],
+    "answer": "216",
+    "explanation": "Cube means multiply the number three times: 6 × 6 × 6 = 216."
+  },
+  {
+    "question": "Simplify: (60 − 24) ÷ 12",
+    "options": ["2", "3", "4", "5"],
+    "answer": "3",
+    "explanation": "Inside brackets: 60 − 24 = 36. Then divide: 36 ÷ 12 = 3."
+  },
+  {
+    "question": "What is the mean of 5, 10, 15, 20, 25?",
+    "options": ["10", "12", "15", "20"],
+    "answer": "15",
+    "explanation": "Mean = (sum ÷ number of values). (5+10+15+20+25) ÷ 5 = 75 ÷ 5 = 15."
+  },
+  {
+    "question": "Solve: 12x = 96",
+    "options": ["6", "7", "8", "9"],
+    "answer": "8",
+    "explanation": "Divide both sides by 12: 96 ÷ 12 = 8."
+  },
+  {
+    "question": "What is the perimeter of a rectangle with length 14 and width 9?",
+    "options": ["40", "44", "46", "48"],
+    "answer": "46",
+    "explanation": "Perimeter = 2 × (length + width) = 2 × (14 + 9) = 2 × 23 = 46."
+  },
+  
+  {
+    "question": "Simplify: (72 ÷ 8) + 15",
+    "options": ["22", "23", "24", "25"],
+    "answer": "24",
+    "explanation": "First divide: 72 ÷ 8 = 9. Then add 15: 9 + 15 = 24."
+  },
+  {
+    "question": "What is 35% of 200?",
+    "options": ["60", "65", "70", "75"],
+    "answer": "70",
+    "explanation": "35% = 35/100. Multiply 200 × 0.35 = 70."
+  },
+  {
+    "question": "Solve: 5x + 10 = 35",
+    "options": ["3", "4", "5", "6"],
+    "answer": "5",
+    "explanation": "Subtract 10: 35 − 10 = 25. Then divide by 5: 25 ÷ 5 = 5."
+  },
+  {
+    "question": "What is the area of a trapezium with bases 10 and 6, and height 4?",
+    "options": ["28", "30", "32", "34"],
+    "answer": "32",
+    "explanation": "Area = ½ × (sum of bases) × height = ½ × (10+6) × 4 = ½ × 16 × 4 = 32."
+  },
+  {
+    "question": "Convert 5.5 meters into centimeters.",
+    "options": ["550", "55", "505", "500"],
+    "answer": "550",
+    "explanation": "1 meter = 100 cm. 5.5 × 100 = 550 cm."
+  },
+  {
+    "question": "What is the square of 20?",
+    "options": ["200", "300", "400", "500"],
+    "answer": "400",
+    "explanation": "Square means multiply the number by itself: 20 × 20 = 400."
+  },
+  {
+    "question": "Simplify: (90 − 45) ÷ 9",
+    "options": ["4", "5", "6", "7"],
+    "answer": "5",
+    "explanation": "Inside brackets: 90 − 45 = 45. Then divide: 45 ÷ 9 = 5."
+  },
+  {
+    "question": "What is the median of 2, 4, 6, 8, 10?",
+    "options": ["4", "6", "8", "10"],
+    "answer": "6",
+    "explanation": "Median is the middle value when numbers are ordered. Here the middle is 6."
+  },
+  {
+    "question": "Solve: 15x = 120",
+    "options": ["6", "7", "8", "9"],
+    "answer": "8",
+    "explanation": "Divide both sides by 15: 120 ÷ 15 = 8."
+  },
+  {
+    "question": "What is the circumference of a circle with diameter 14 (use π ≈ 3.14)?",
+    "options": ["43.96", "44.00", "45.00", "46.00"],
+    "answer": "43.96",
+    "explanation": "Circumference = π × diameter = 3.14 × 14 = 43.96."
+  },
+  
+  {
+    "question": "Simplify: (100 ÷ 20) × 6",
+    "options": ["25", "26", "27", "30"],
+    "answer": "30",
+    "explanation": "First divide: 100 ÷ 20 = 5. Then multiply: 5 × 6 = 30."
+  },
+  {
+    "question": "What is 12.5% of 160?",
+    "options": ["15", "18", "20", "25"],
+    "answer": "20",
+    "explanation": "12.5% = 12.5/100 = 0.125. Multiply 160 × 0.125 = 20."
+  },
+  {
+    "question": "Solve: 7x − 14 = 28",
+    "options": ["4", "5", "6", "7"],
+    "answer": "6",
+    "explanation": "Add 14: 28 + 14 = 42. Then divide by 7: 42 ÷ 7 = 6."
+  },
+  {
+    "question": "What is the area of a rhombus with diagonals 10 and 8?",
+    "options": ["20", "30", "40", "50"],
+    "answer": "40",
+    "explanation": "Area = ½ × d1 × d2 = ½ × 10 × 8 = 40."
+  },
+  {
+    "question": "Convert 3 hours 45 minutes into minutes.",
+    "options": ["180", "200", "210", "225"],
+    "answer": "225",
+    "explanation": "3 hours = 180 minutes. Add 45 minutes = 225 minutes."
+  },
+  {
+    "question": "What is the cube of 7?",
+    "options": ["243", "343", "373", "400"],
+    "answer": "343",
+    "explanation": "Cube means multiply the number three times: 7 × 7 × 7 = 343."
+  },
+  {
+    "question": "Simplify: (120 − 60) ÷ 15",
+    "options": ["3", "4", "5", "6"],
+    "answer": "4",
+    "explanation": "Inside brackets: 120 − 60 = 60. Then divide: 60 ÷ 15 = 4."
+  },
+  {
+    "question": "What is the mode of 1, 2, 2, 3, 4, 4, 4?",
+    "options": ["2", "3", "4", "5"],
+    "answer": "4",
+    "explanation": "Mode is the most frequent value. Here, 4 appears three times."
+  },
+  {
+    "question": "Solve: 18x = 162",
+    "options": ["7", "8", "9", "10"],
+    "answer": "9",
+    "explanation": "Divide both sides by 18: 162 ÷ 18 = 9."
+  },
+  {
+    "question": "What is the surface area of a cube with side length 6?",
+    "options": ["180", "200", "216", "240"],
+    "answer": "216",
+    "explanation": "Surface area = 6 × side² = 6 × 36 = 216."
+  },
+  {
+    "question": "Simplify: (150 ÷ 25) + 9",
+    "options": ["12", "13", "14", "15"],
+    "answer": "15",
+    "explanation": "First divide: 150 ÷ 25 = 6. Then add 9: 6 + 9 = 15."
+  },
+  {
+    "question": "What is 60% of 150?",
+    "options": ["80", "85", "90", "95"],
+    "answer": "90",
+    "explanation": "60% = 60/100. Multiply 150 × 0.6 = 90."
+  },
+  {
+    "question": "Solve: 9x − 18 = 27",
+    "options": ["4", "5", "6", "7"],
+    "answer": "5",
+    "explanation": "Add 18: 27 + 18 = 45. Then divide by 9: 45 ÷ 9 = 5."
+  },
+  {
+    "question": "What is the area of a circle with diameter 10 (use π ≈ 3.14)?",
+    "options": ["75", "78.5", "80", "85"],
+    "answer": "78.5",
+    "explanation": "Radius = 10 ÷ 2 = 5. Area = π × r² = 3.14 × 25 = 78.5."
+  },
+  {
+    "question": "Convert 2 days into hours.",
+    "options": ["24", "36", "48", "60"],
+    "answer": "48",
+    "explanation": "1 day = 24 hours. 2 × 24 = 48 hours."
+  },
+  {
+    "question": "What is the square root of 225?",
+    "options": ["14", "15", "16", "17"],
+    "answer": "15",
+    "explanation": "15 × 15 = 225, so √225 = 15."
+  },
+  {
+    "question": "Simplify: (200 − 80) ÷ 20",
+    "options": ["5", "6", "7", "8"],
+    "answer": "6",
+    "explanation": "Inside brackets: 200 − 80 = 120. Then divide: 120 ÷ 20 = 6."
+  },
+  {
+    "question": "What is the mean of 12, 18, 24, 30?",
+    "options": ["18", "20", "21", "22"],
+    "answer": "21",
+    "explanation": "Mean = (sum ÷ number of values). (12+18+24+30) ÷ 4 = 84 ÷ 4 = 21."
+  },
+  {
+    "question": "Solve: 20x = 200",
+    "options": ["8", "9", "10", "11"],
+    "answer": "10",
+    "explanation": "Divide both sides by 20: 200 ÷ 20 = 10."
+  },
+  {
+    "question": "What is the perimeter of a square with side length 12?",
+    "options": ["36", "44", "48", "52"],
+    "answer": "48",
+    "explanation": "Perimeter = 4 × side length = 4 × 12 = 48."
+  },
+  
+  {
+    "question": "Simplify: (300 ÷ 50) × 7",
+    "options": ["40", "41", "42", "43"],
+    "answer": "42",
+    "explanation": "First divide: 300 ÷ 50 = 6. Then multiply: 6 × 7 = 42."
+  },
+  {
+    "question": "What is 80% of 250?",
+    "options": ["180", "190", "200", "210"],
+    "answer": "200",
+    "explanation": "80% = 80/100. Multiply 250 × 0.8 = 200."
+  },
+  {
+    "question": "Solve: 10x − 25 = 75",
+    "options": ["8", "9", "10", "11"],
+    "answer": "10",
+    "explanation": "Add 25: 75 + 25 = 100. Then divide by 10: 100 ÷ 10 = 10."
+  },
+  {
+    "question": "What is the area of a rectangle with length 15 and width 12?",
+    "options": ["160", "170", "175", "180"],
+    "answer": "180",
+    "explanation": "Area = length × width = 15 × 12 = 180."
+  },
+  {
+    "question": "Convert 0.2 kilometers into meters.",
+    "options": ["20", "200", "2000", "20,000"],
+    "answer": "200",
+    "explanation": "1 km = 1000 m. 0.2 × 1000 = 200 m."
+  },
+  {
+    "question": "What is the square of 25?",
+    "options": ["500", "600", "625", "650"],
+    "answer": "625",
+    "explanation": "Square means multiply the number by itself: 25 × 25 = 625."
+  },
+  {
+    "question": "Simplify: (400 − 160) ÷ 40",
+    "options": ["5", "6", "7", "8"],
+    "answer": "6",
+    "explanation": "Inside brackets: 400 − 160 = 240. Then divide: 240 ÷ 40 = 6."
+  },
+  {
+    "question": "What is the median of 10, 20, 30, 40, 50?",
+    "options": ["20", "30", "40", "50"],
+    "answer": "30",
+    "explanation": "Median is the middle value when numbers are ordered. Here the middle is 30."
+  },
+  {
+    "question": "Solve: 25x = 225",
+    "options": ["7", "8", "9", "10"],
+    "answer": "9",
+    "explanation": "Divide both sides by 25: 225 ÷ 25 = 9."
+  },
+  {
+    "question": "What is the volume of a cylinder with radius 3 and height 10 (use π ≈ 3.14)?",
+    "options": ["280", "282.6", "285", "290"],
+    "answer": "282.6",
+    "explanation": "Volume = π × r² × h = 3.14 × 9 × 10 = 282.6."
+  }
+]
+
+
+
+
+
+
+
+

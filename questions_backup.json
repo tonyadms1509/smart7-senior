@@ -1,0 +1,602 @@
+[
+  {
+    "question": "Simplify: 36 ÷ 6",
+    "options": ["5", "6", "7"],
+    "answer": "6",
+    "explanation": "36 divided by 6 equals 6."
+  },
+  {
+    "question": "Solve: 3x = 12",
+    "options": ["x = 3", "x = 4", "x = 12"],
+    "answer": "x = 4",
+    "explanation": "Divide both sides by 3 → x = 12 ÷ 3 = 4."
+  },
+  {
+    "question": "Area of a rectangle with length 8 cm and width 5 cm?",
+    "options": ["40 cm²", "13 cm²", "20 cm²"],
+    "answer": "40 cm²",
+    "explanation": "Area = length × width = 8 × 5 = 40 cm²."
+  },
+  {
+    "question": "Convert 1/2 to a decimal.",
+    "options": ["0.2", "0.5", "0.25"],
+    "answer": "0.5",
+    "explanation": "1 ÷ 2 = 0.5."
+  },
+  {
+    "question": "Simplify: 5²",
+    "options": ["10", "25", "15"],
+    "answer": "25",
+    "explanation": "5² = 5 × 5 = 25."
+  },
+  {
+    "question": "Mode of 2, 4, 4, 6, 8?",
+    "options": ["2", "4", "6"],
+    "answer": "4",
+    "explanation": "Mode is the most frequent number. 4 appears twice."
+  },
+  {
+    "question": "Volume of a cube with side length 3 cm?",
+    "options": ["9 cm³", "27 cm³", "18 cm³"],
+    "answer": "27 cm³",
+    "explanation": "Volume = side³ = 3 × 3 × 3 = 27 cm³."
+  },
+  {
+    "question": "Solve: 20 − (2 × 6)",
+    "options": ["8", "12", "14"],
+    "answer": "8",
+    "explanation": "Order of operations: 2 × 6 = 12, then 20 − 12 = 8."
+  },
+  {
+    "question": "Simplify: 50/100",
+    "options": ["1/2", "1/4", "1/5"],
+    "answer": "1/2",
+    "explanation": "Divide numerator and denominator by 50 → 50 ÷ 50 = 1, 100 ÷ 50 = 2 → 1/2."
+  },
+  {
+    "question": "Solve: 8x = 64",
+    "options": ["x = 8", "x = 64", "x = 16"],
+    "answer": "x = 8",
+    "explanation": "Divide both sides by 8 → x = 64 ÷ 8 = 8."
+  },
+    {
+    "question": "Simplify: 72 ÷ 9",
+    "options": ["6", "7", "8"],
+    "answer": "8",
+    "explanation": "72 divided by 9 equals 8."
+  },
+  {
+    "question": "Solve: 5x = 25",
+    "options": ["x = 20", "x = 5", "x = 25"],
+    "answer": "x = 5",
+    "explanation": "Divide both sides by 5 → x = 25 ÷ 5 = 5."
+  },
+  {
+    "question": "Perimeter of a square with side length 4 cm?",
+    "options": ["12 cm", "16 cm", "20 cm"],
+    "answer": "16 cm",
+    "explanation": "Perimeter = 4 × side = 4 × 4 = 16 cm."
+  },
+  {
+    "question": "Convert 3/4 to a decimal.",
+    "options": ["0.25", "0.5", "0.75"],
+    "answer": "0.75",
+    "explanation": "3 ÷ 4 = 0.75."
+  },
+  {
+    "question": "Simplify: 7²",
+    "options": ["14", "49", "21"],
+    "answer": "49",
+    "explanation": "7² = 7 × 7 = 49."
+  },
+  {
+    "question": "Median of 3, 7, 9?",
+    "options": ["3", "7", "9"],
+    "answer": "7",
+    "explanation": "Median is the middle value when numbers are ordered."
+  },
+  {
+    "question": "Volume of a cube with side length 4 cm?",
+    "options": ["16 cm³", "64 cm³", "32 cm³"],
+    "answer": "64 cm³",
+    "explanation": "Volume = side³ = 4 × 4 × 4 = 64 cm³."
+  },
+  {
+    "question": "Solve: 15 − (3 × 4)",
+    "options": ["3", "9", "12"],
+    "answer": "3",
+    "explanation": "Order of operations: 3 × 4 = 12, then 15 − 12 = 3."
+  },
+  {
+    "question": "Simplify: 25/100",
+    "options": ["1/2", "1/4", "1/5"],
+    "answer": "1/4",
+    "explanation": "Divide numerator and denominator by 25 → 25 ÷ 25 = 1, 100 ÷ 25 = 4 → 1/4."
+  },
+  {
+    "question": "Solve: 9x = 81",
+    "options": ["x = 9", "x = 81", "x = 18"],
+    "answer": "x = 9",
+    "explanation": "Divide both sides by 9 → x = 81 ÷ 9 = 9."
+  },
+    {
+    "question": "Simplify: 45 ÷ 5",
+    "options": ["8", "9", "10"],
+    "answer": "9",
+    "explanation": "45 divided by 5 equals 9."
+  },
+  {
+    "question": "Solve: 2x + 6 = 10",
+    "options": ["x = 2", "x = 4", "x = 6"],
+    "answer": "x = 2",
+    "explanation": "Subtract 6 from both sides → 2x = 4, then divide by 2 → x = 2."
+  },
+  {
+    "question": "Area of a triangle with base 10 cm and height 6 cm?",
+    "options": ["30 cm²", "60 cm²", "15 cm²"],
+    "answer": "30 cm²",
+    "explanation": "Area = ½ × base × height = ½ × 10 × 6 = 30 cm²."
+  },
+  {
+    "question": "Convert 2/5 to a decimal.",
+    "options": ["0.2", "0.4", "0.5"],
+    "answer": "0.4",
+    "explanation": "2 ÷ 5 = 0.4."
+  },
+  {
+    "question": "Simplify: 10²",
+    "options": ["20", "100", "50"],
+    "answer": "100",
+    "explanation": "10² = 10 × 10 = 100."
+  },
+  {
+    "question": "Range of 2, 5, 9?",
+    "options": ["7", "5", "9"],
+    "answer": "7",
+    "explanation": "Range = largest − smallest = 9 − 2 = 7."
+  },
+  {
+    "question": "Volume of a cube with side length 5 cm?",
+    "options": ["25 cm³", "125 cm³", "100 cm³"],
+    "answer": "125 cm³",
+    "explanation": "Volume = side³ = 5 × 5 × 5 = 125 cm³."
+  },
+  {
+    "question": "Solve: 30 − (2 × 9)",
+    "options": ["12", "18", "20"],
+    "answer": "12",
+    "explanation": "Order of operations: 2 × 9 = 18, then 30 − 18 = 12."
+  },
+  {
+    "question": "Simplify: 10/20",
+    "options": ["1/2", "1/4", "1/5"],
+    "answer": "1/2",
+    "explanation": "Divide numerator and denominator by 10 → 10 ÷ 10 = 1, 20 ÷ 10 = 2 → 1/2."
+  },
+  {
+    "question": "Solve: 7x = 49",
+    "options": ["x = 7", "x = 49", "x = 14"],
+    "answer": "x = 7",
+    "explanation": "Divide both sides by 7 → x = 49 ÷ 7 = 7."
+  },
+    {
+    "question": "Simplify: 56 ÷ 7",
+    "options": ["6", "7", "8"],
+    "answer": "8",
+    "explanation": "56 divided by 7 equals 8."
+  },
+  {
+    "question": "Solve: 4x = 28",
+    "options": ["x = 7", "x = 28", "x = 14"],
+    "answer": "x = 7",
+    "explanation": "Divide both sides by 4 → x = 28 ÷ 4 = 7."
+  },
+  {
+    "question": "Area of a square with side length 9 cm?",
+    "options": ["81 cm²", "18 cm²", "45 cm²"],
+    "answer": "81 cm²",
+    "explanation": "Area = side × side = 9 × 9 = 81 cm²."
+  },
+  {
+    "question": "Convert 1/5 to a decimal.",
+    "options": ["0.1", "0.2", "0.5"],
+    "answer": "0.2",
+    "explanation": "1 ÷ 5 = 0.2."
+  },
+  {
+    "question": "Simplify: 12²",
+    "options": ["24", "144", "120"],
+    "answer": "144",
+    "explanation": "12² = 12 × 12 = 144."
+  },
+  {
+    "question": "Mean of 2, 4, 6, 8?",
+    "options": ["4", "5", "6"],
+    "answer": "5",
+    "explanation": "Mean = (2 + 4 + 6 + 8) ÷ 4 = 20 ÷ 4 = 5."
+  },
+  {
+    "question": "Volume of a cube with side length 6 cm?",
+    "options": ["36 cm³", "216 cm³", "96 cm³"],
+    "answer": "216 cm³",
+    "explanation": "Volume = side³ = 6 × 6 × 6 = 216 cm³."
+  },
+  {
+    "question": "Solve: 50 − (5 × 8)",
+    "options": ["10", "20", "30"],
+    "answer": "10",
+    "explanation": "Order of operations: 5 × 8 = 40, then 50 − 40 = 10."
+  },
+  {
+    "question": "Simplify: 75/100",
+    "options": ["3/4", "1/2", "1/5"],
+    "answer": "3/4",
+    "explanation": "Divide numerator and denominator by 25 → 75 ÷ 25 = 3, 100 ÷ 25 = 4 → 3/4."
+  },
+  {
+    "question": "Solve: 6x = 36",
+    "options": ["x = 6", "x = 36", "x = 12"],
+    "answer": "x = 6",
+    "explanation": "Divide both sides by 6 → x = 36 ÷ 6 = 6."
+  },
+    {
+    "question": "Simplify: 63 ÷ 9",
+    "options": ["6", "7", "8"],
+    "answer": "7",
+    "explanation": "63 divided by 9 equals 7."
+  },
+  {
+    "question": "Solve: 3x + 9 = 18",
+    "options": ["x = 3", "x = 6", "x = 9"],
+    "answer": "x = 3",
+    "explanation": "Subtract 9 from both sides → 3x = 9, then divide by 3 → x = 3."
+  },
+  {
+    "question": "Area of a rectangle with length 12 cm and width 4 cm?",
+    "options": ["48 cm²", "16 cm²", "36 cm²"],
+    "answer": "48 cm²",
+    "explanation": "Area = length × width = 12 × 4 = 48 cm²."
+  },
+  {
+    "question": "Convert 5/8 to a decimal.",
+    "options": ["0.5", "0.625", "0.75"],
+    "answer": "0.625",
+    "explanation": "5 ÷ 8 = 0.625."
+  },
+  {
+    "question": "Simplify: 15²",
+    "options": ["30", "225", "150"],
+    "answer": "225",
+    "explanation": "15² = 15 × 15 = 225."
+  },
+  {
+    "question": "Mode of 1, 2, 2, 3, 4?",
+    "options": ["1", "2", "3"],
+    "answer": "2",
+    "explanation": "Mode is the most frequent number. 2 appears twice."
+  },
+  {
+    "question": "Volume of a cube with side length 2 cm?",
+    "options": ["4 cm³", "8 cm³", "16 cm³"],
+    "answer": "8 cm³",
+    "explanation": "Volume = side³ = 2 × 2 × 2 = 8 cm³."
+  },
+  {
+    "question": "Solve: 100 − (4 × 20)",
+    "options": ["20", "40", "60"],
+    "answer": "20",
+    "explanation": "Order of operations: 4 × 20 = 80, then 100 − 80 = 20."
+  },
+  {
+    "question": "Simplify: 40/80",
+    "options": ["1/2", "1/4", "1/5"],
+    "answer": "1/2",
+    "explanation": "Divide numerator and denominator by 40 → 40 ÷ 40 = 1, 80 ÷ 40 = 2 → 1/2."
+  },
+  {
+    "question": "Solve: 12x = 96",
+    "options": ["x = 8", "x = 12", "x = 24"],
+    "answer": "x = 8",
+    "explanation": "Divide both sides by 12 → x = 96 ÷ 12 = 8."
+  },
+    {
+    "question": "Simplify: 84 ÷ 12",
+    "options": ["6", "7", "8"],
+    "answer": "7",
+    "explanation": "84 divided by 12 equals 7."
+  },
+  {
+    "question": "Solve: 2x − 4 = 10",
+    "options": ["x = 7", "x = 5", "x = 10"],
+    "answer": "x = 7",
+    "explanation": "Add 4 to both sides → 2x = 14, then divide by 2 → x = 7."
+  },
+  {
+    "question": "Area of a circle with radius 7 cm? (Use π ≈ 3.14)",
+    "options": ["154 cm²", "49 cm²", "100 cm²"],
+    "answer": "154 cm²",
+    "explanation": "Area = πr² = 3.14 × 7² = 3.14 × 49 ≈ 154 cm²."
+  },
+  {
+    "question": "Convert 7/10 to a decimal.",
+    "options": ["0.7", "0.75", "0.8"],
+    "answer": "0.7",
+    "explanation": "7 ÷ 10 = 0.7."
+  },
+  {
+    "question": "Simplify: 20²",
+    "options": ["200", "400", "20"],
+    "answer": "400",
+    "explanation": "20² = 20 × 20 = 400."
+  },
+  {
+    "question": "Median of 5, 7, 9, 11, 13?",
+    "options": ["7", "9", "11"],
+    "answer": "9",
+    "explanation": "Median is the middle value when numbers are ordered."
+  },
+  {
+    "question": "Volume of a cube with side length 7 cm?",
+    "options": ["343 cm³", "49 cm³", "100 cm³"],
+    "answer": "343 cm³",
+    "explanation": "Volume = side³ = 7 × 7 × 7 = 343 cm³."
+  },
+  {
+    "question": "Solve: 60 − (3 × 15)",
+    "options": ["15", "20", "25"],
+    "answer": "15",
+    "explanation": "Order of operations: 3 × 15 = 45, then 60 − 45 = 15."
+  },
+  {
+    "question": "Simplify: 90/180",
+    "options": ["1/2", "1/3", "1/4"],
+    "answer": "1/2",
+    "explanation": "Divide numerator and denominator by 90 → 90 ÷ 90 = 1, 180 ÷ 90 = 2 → 1/2."
+  },
+  {
+    "question": "Solve: 14x = 98",
+    "options": ["x = 7", "x = 14", "x = 98"],
+    "answer": "x = 7",
+    "explanation": "Divide both sides by 14 → x = 98 ÷ 14 = 7."
+  },
+    {
+    "question": "Simplify: 84 ÷ 12",
+    "options": ["6", "7", "8"],
+    "answer": "7",
+    "explanation": "84 divided by 12 equals 7."
+  },
+  {
+    "question": "Solve: 2x − 4 = 10",
+    "options": ["x = 7", "x = 5", "x = 10"],
+    "answer": "x = 7",
+    "explanation": "Add 4 to both sides → 2x = 14, then divide by 2 → x = 7."
+  },
+  {
+    "question": "Area of a circle with radius 7 cm? (Use π ≈ 3.14)",
+    "options": ["154 cm²", "49 cm²", "100 cm²"],
+    "answer": "154 cm²",
+    "explanation": "Area = πr² = 3.14 × 7² = 3.14 × 49 ≈ 154 cm²."
+  },
+  {
+    "question": "Convert 7/10 to a decimal.",
+    "options": ["0.7", "0.75", "0.8"],
+    "answer": "0.7",
+    "explanation": "7 ÷ 10 = 0.7."
+  },
+  {
+    "question": "Simplify: 20²",
+    "options": ["200", "400", "20"],
+    "answer": "400",
+    "explanation": "20² = 20 × 20 = 400."
+  },
+  {
+    "question": "Median of 5, 7, 9, 11, 13?",
+    "options": ["7", "9", "11"],
+    "answer": "9",
+    "explanation": "Median is the middle value when numbers are ordered."
+  },
+  {
+    "question": "Volume of a cube with side length 7 cm?",
+    "options": ["343 cm³", "49 cm³", "100 cm³"],
+    "answer": "343 cm³",
+    "explanation": "Volume = side³ = 7 × 7 × 7 = 343 cm³."
+  },
+  {
+    "question": "Solve: 60 − (3 × 15)",
+    "options": ["15", "20", "25"],
+    "answer": "15",
+    "explanation": "Order of operations: 3 × 15 = 45, then 60 − 45 = 15."
+  },
+  {
+    "question": "Simplify: 90/180",
+    "options": ["1/2", "1/3", "1/4"],
+    "answer": "1/2",
+    "explanation": "Divide numerator and denominator by 90 → 90 ÷ 90 = 1, 180 ÷ 90 = 2 → 1/2."
+  },
+  {
+    "question": "Solve: 14x = 98",
+    "options": ["x = 7", "x = 14", "x = 98"],
+    "answer": "x = 7",
+    "explanation": "Divide both sides by 14 → x = 98 ÷ 14 = 7."
+  },
+    {
+    "question": "Simplify: 96 ÷ 12",
+    "options": ["6", "7", "8"],
+    "answer": "8",
+    "explanation": "96 divided by 12 equals 8."
+  },
+  {
+    "question": "Solve: 5x − 10 = 15",
+    "options": ["x = 5", "x = 7", "x = 10"],
+    "answer": "x = 5",
+    "explanation": "Add 10 to both sides → 5x = 25, then divide by 5 → x = 5."
+  },
+  {
+    "question": "Area of a parallelogram with base 8 cm and height 6 cm?",
+    "options": ["48 cm²", "14 cm²", "36 cm²"],
+    "answer": "48 cm²",
+    "explanation": "Area = base × height = 8 × 6 = 48 cm²."
+  },
+  {
+    "question": "Convert 9/20 to a decimal.",
+    "options": ["0.45", "0.5", "0.25"],
+    "answer": "0.45",
+    "explanation": "9 ÷ 20 = 0.45."
+  },
+  {
+    "question": "Simplify: 25²",
+    "options": ["50", "625", "250"],
+    "answer": "625",
+    "explanation": "25² = 25 × 25 = 625."
+  },
+  {
+    "question": "Range of 10, 15, 25?",
+    "options": ["10", "15", "20"],
+    "answer": "15",
+    "explanation": "Range = largest − smallest = 25 − 10 = 15."
+  },
+  {
+    "question": "Volume of a cube with side length 8 cm?",
+    "options": ["64 cm³", "512 cm³", "128 cm³"],
+    "answer": "512 cm³",
+    "explanation": "Volume = side³ = 8 × 8 × 8 = 512 cm³."
+  },
+  {
+    "question": "Solve: 45 − (5 × 7)",
+    "options": ["10", "15", "20"],
+    "answer": "10",
+    "explanation": "Order of operations: 5 × 7 = 35, then 45 − 35 = 10."
+  },
+  {
+    "question": "Simplify: 120/240",
+    "options": ["1/2", "1/3", "1/4"],
+    "answer": "1/2",
+    "explanation": "Divide numerator and denominator by 120 → 120 ÷ 120 = 1, 240 ÷ 120 = 2 → 1/2."
+  },
+  {
+    "question": "Solve: 16x = 64",
+    "options": ["x = 4", "x = 8", "x = 16"],
+    "answer": "x = 4",
+    "explanation": "Divide both sides by 16 → x = 64 ÷ 16 = 4."
+  },
+    {
+    "question": "Simplify: 72 ÷ 8",
+    "options": ["8", "9", "10"],
+    "answer": "9",
+    "explanation": "72 divided by 8 equals 9."
+  },
+  {
+    "question": "Solve: 3x − 6 = 12",
+    "options": ["x = 6", "x = 4", "x = 8"],
+    "answer": "x = 6",
+    "explanation": "Add 6 to both sides → 3x = 18, then divide by 3 → x = 6."
+  },
+  {
+    "question": "Area of a trapezium with bases 10 cm and 6 cm, height 4 cm?",
+    "options": ["32 cm²", "40 cm²", "24 cm²"],
+    "answer": "32 cm²",
+    "explanation": "Area = ½ × (sum of bases) × height = ½ × (10 + 6) × 4 = 32 cm²."
+  },
+  {
+    "question": "Convert 3/10 to a decimal.",
+    "options": ["0.3", "0.33", "0.25"],
+    "answer": "0.3",
+    "explanation": "3 ÷ 10 = 0.3."
+  },
+  {
+    "question": "Simplify: 30²",
+    "options": ["60", "900", "300"],
+    "answer": "900",
+    "explanation": "30² = 30 × 30 = 900."
+  },
+  {
+    "question": "Mean of 4, 8, 12?",
+    "options": ["6", "8", "10"],
+    "answer": "8",
+    "explanation": "Mean = (4 + 8 + 12) ÷ 3 = 24 ÷ 3 = 8."
+  },
+  {
+    "question": "Volume of a cube with side length 9 cm?",
+    "options": ["81 cm³", "729 cm³", "243 cm³"],
+    "answer": "729 cm³",
+    "explanation": "Volume = side³ = 9 × 9 × 9 = 729 cm³."
+  },
+  {
+    "question": "Solve: 25 − (3 × 7)",
+    "options": ["4", "6", "10"],
+    "answer": "4",
+    "explanation": "Order of operations: 3 × 7 = 21, then 25 − 21 = 4."
+  },
+  {
+    "question": "Simplify: 150/300",
+    "options": ["1/2", "1/3", "1/4"],
+    "answer": "1/2",
+    "explanation": "Divide numerator and denominator by 150 → 150 ÷ 150 = 1, 300 ÷ 150 = 2 → 1/2."
+  },
+  {
+    "question": "Solve: 18x = 54",
+    "options": ["x = 3", "x = 6", "x = 9"],
+    "answer": "x = 3",
+    "explanation": "Divide both sides by 18 → x = 54 ÷ 18 = 3."
+  },
+    {
+    "question": "Simplify: 100 ÷ 20",
+    "options": ["4", "5", "6"],
+    "answer": "5",
+    "explanation": "100 divided by 20 equals 5."
+  },
+  {
+    "question": "Solve: 6x + 12 = 30",
+    "options": ["x = 3", "x = 5", "x = 6"],
+    "answer": "x = 3",
+    "explanation": "Subtract 12 from both sides → 6x = 18, then divide by 6 → x = 3."
+  },
+  {
+    "question": "Area of a rectangle with length 15 cm and width 7 cm?",
+    "options": ["105 cm²", "22 cm²", "75 cm²"],
+    "answer": "105 cm²",
+    "explanation": "Area = length × width = 15 × 7 = 105 cm²."
+  },
+  {
+    "question": "Convert 11/20 to a decimal.",
+    "options": ["0.55", "0.5", "0.6"],
+    "answer": "0.55",
+    "explanation": "11 ÷ 20 = 0.55."
+  },
+  {
+    "question": "Simplify: 35²",
+    "options": ["70", "1225", "350"],
+    "answer": "1225",
+    "explanation": "35² = 35 × 35 = 1225."
+  },
+  {
+    "question": "Median of 2, 4, 6, 8, 10?",
+    "options": ["4", "6", "8"],
+    "answer": "6",
+    "explanation": "Median is the middle value when numbers are ordered."
+  },
+  {
+    "question": "Volume of a cube with side length 10 cm?",
+    "options": ["100 cm³", "1000 cm³", "500 cm³"],
+    "answer": "1000 cm³",
+    "explanation": "Volume = side³ = 10 × 10 × 10 = 1000 cm³."
+  },
+  {
+    "question": "Solve: 80 − (4 × 15)",
+    "options": ["20", "30", "40"],
+    "answer": "20",
+    "explanation": "Order of operations: 4 × 15 = 60, then 80 − 60 = 20."
+  },
+  {
+    "question": "Simplify: 200/400",
+    "options": ["1/2", "1/4", "1/5"],
+    "answer": "1/2",
+    "explanation": "Divide numerator and denominator by 200 → 200 ÷ 200 = 1, 400 ÷ 200 = 2 → 1/2."
+  },
+  {
+    "question": "Solve: 20x = 100",
+    "options": ["x = 5", "x = 10", "x = 20"],
+    "answer": "x = 5",
+    "explanation": "Divide both sides by 20 → x = 100 ÷ 20 = 5."
+  }
+]
